@@ -1,0 +1,37 @@
+from setuptools import setup
+
+setup(
+    name='filelock',
+    version='4.3.2',
+    description='A platform independent file lock.',
+    maintainer_email='Bernát Gábor <gaborjbernat@gmail.com>',
+    classifiers=[
+        'Development Status :: 5 - Production/Stable',
+        'Intended Audience :: Developers',
+        'Operating System :: OS Independent',
+        'Programming Language :: Python',
+        'Programming Language :: Python :: 3 :: Only',
+        'Programming Language :: Python :: 3.11',
+        'Programming Language :: Python :: 3.12',
+        'Programming Language :: Python :: 3.13',
+        'Programming Language :: Python :: 3.14',
+        'Programming Language :: Python :: 3.15',
+        'Topic :: Software Development :: Libraries',
+        'Topic :: System',
+    ],
+    packages=[
+        'filelock',
+        'filelock._async_lock',
+        'filelock._core',
+        'filelock._filesystem',
+        'filelock._filesystem._windows',
+        'filelock._identity',
+        'filelock._native',
+        'filelock._soft',
+        'filelock._soft._exclusive',
+        'filelock._soft._read_write',
+        'filelock._soft._strict',
+        'filelock._sqlite',
+    ],
+    package_dir={'': 'src'},
+)
